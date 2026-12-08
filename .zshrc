@@ -109,3 +109,5 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
 export GOPATH="$HOME/go/bin"
+
+alias tigressrun="tigress --Environment=x86_64:Linux:Gcc:16.2 --Compiler=$(which gcc)"
